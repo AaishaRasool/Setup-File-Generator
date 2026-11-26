@@ -1,0 +1,20 @@
+# Python virtual environment
+venv/
+.venv/
+
+# PyInstaller generated files
+build/
+dist/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment files
+.env
+.env.*
+
+# IDE
+.vscode/
+# Temporary test files
+Target/
